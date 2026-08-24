@@ -31,3 +31,12 @@ streamlit run app.py
 ## Observacao
 
 O contexto JOVI e usado apenas como contextualizacao academica. Os dados de carga e latencia sao os fornecidos pelo enunciado da atividade e nao representam medicoes comprovadas da infraestrutura real da JOVI.
+
+## Integrantes
+
+1ESPV
+Renan Queiroz - RM569077
+Pedro Marques - RM569307
+Enzo Alves - RM569665
+Evandro Marcondes - RM572473
+Raphael de Oliveira - RM571065
